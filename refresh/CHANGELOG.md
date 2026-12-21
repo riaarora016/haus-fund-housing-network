@@ -2,6 +2,10 @@
 
 One paragraph per run, newest first. Written by refresh/normalize.ts (Claude summarises the diff; facts only).
 
+## 2026-12-21 22:50 UTC
+
+44 field changes across 22 rows. Booking scrape: 22 sites read, 9 need adapter work (Adelaide Hostel: no US$ nightly prices parsed (JS widget not rendered?); Amsterdam Hostel: no US$ nightly prices parsed (JS widget not rendered?); Bposhtels SF Union Square: no US$ nightly prices parsed (JS widget not rendered?); Green Tortoise Hostel: no US$ nightly prices parsed (JS widget not rendered?)…). Listings: 20 checked, 0 gone. 0 rows greyed for no reply in 21 days.
+
 ## 2026-12-21 18:57 UTC
 
 22 field changes across 22 rows. Booking scrape: 22 sites read, 9 need adapter work (Adelaide Hostel: no US$ nightly prices parsed (JS widget not rendered?); Amsterdam Hostel: no US$ nightly prices parsed (JS widget not rendered?); Bposhtels SF Union Square: no US$ nightly prices parsed (JS widget not rendered?); Green Tortoise Hostel: no US$ nightly prices parsed (JS widget not rendered?)…). Listings: 20 checked, 0 gone. 0 rows greyed for no reply in 21 days.
